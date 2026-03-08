@@ -1,0 +1,31 @@
+.DS_Store
+.vscode/
+.idea/
+.cursor/
+
+# Root build artifacts
+/bs_main
+/rates_demo
+/xva_demo
+/test_*
+/lib*.a
+/compile_commands.json
+/CMakeCache.txt
+/CMakeFiles/
+/Makefile
+/cmake_install.cmake
+/Testing/
+
+# Generated output directories
+/out/build*/
+/out/jit/
+/out/vectorization/
+
+# Generated logs and transient output
+/out/*.log
+/out/*.dylib
+/out/*.so
+/out/*.tmp
+
+# Keep curated reports
+!/out/aadc_xva_performance_report.md
