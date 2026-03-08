@@ -16,16 +16,6 @@
 /cmake_install.cmake
 /Testing/
 
-# Generated output directories
-/out/build*/
-/out/jit/
-/out/vectorization/
-
-# Generated logs and transient output
-/out/*.log
-/out/*.dylib
-/out/*.so
-/out/*.tmp
-
-# Keep curated reports
+# Generated output directories and transient files
+/out/*
 !/out/aadc_xva_performance_report.md
